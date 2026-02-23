@@ -1,4 +1,5 @@
 // PARA MULTIPLAS INSTANCIAS DE QUADRADO
+
 public final class Quadrado implements Figura {
 
     private final double lado;

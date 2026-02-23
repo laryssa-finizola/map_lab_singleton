@@ -3,6 +3,10 @@ public abstract class Triangulo implements Figura {
     protected final double altura;
 
     protected Triangulo(double base, double altura) {
+
+        if (base <= 0 || altura <= 0)
+            throw new IllegalArgumentException("Base e altura devem ser > 0");
+        
         this.base = base;
         this.altura = altura;
     }
